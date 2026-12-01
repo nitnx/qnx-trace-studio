@@ -1,0 +1,96 @@
+# QNXTraceStudio tracelogger-style export (µs timestamps)
+0 cpu0 THREAD_READY tid=103 name=can_logger prio=10
+0 cpu0 THREAD_RUNNING tid=103 name=can_logger prio=10
+0 cpu1 THREAD_READY tid=110 name=radar_rx prio=55
+19 cpu1 THREAD_RUNNING tid=110 name=radar_rx prio=55
+100 cpu0 MUTEX_LOCK tid=103 name=can_logger prio=10 mutex=can_bus_mtx
+359 cpu1 THREAD_BLOCKED tid=110 name=radar_rx prio=55
+1000 cpu0 THREAD_READY tid=101 name=brake_ctl prio=60
+1005 cpu0 THREAD_RUNNING tid=101 name=brake_ctl prio=60
+1050 cpu0 MUTEX_CONTEND tid=101 name=brake_ctl prio=60 mutex=can_bus_mtx owner=103
+1050 cpu0 THREAD_RUNNING tid=103 name=can_logger prio=10
+1200 cpu0 THREAD_READY tid=102 name=sensor_fusion prio=40
+1200 cpu0 THREAD_RUNNING tid=102 name=sensor_fusion prio=40
+1300 cpu0 THREAD_READY tid=104 name=diag_comm prio=30
+2000 cpu0 THREAD_READY tid=105 name=telemetry_up prio=8
+2510 cpu1 ISR_ENTER irq=34 raised=2500 budget=50
+2539 cpu1 ISR_EXIT irq=34
+5000 cpu1 THREAD_READY tid=110 name=radar_rx prio=55
+5016 cpu1 THREAD_RUNNING tid=110 name=radar_rx prio=55
+5200 cpu0 THREAD_BLOCKED tid=102 name=sensor_fusion prio=40
+5200 cpu0 THREAD_RUNNING tid=104 name=diag_comm prio=30
+5356 cpu1 THREAD_BLOCKED tid=110 name=radar_rx prio=55
+7200 cpu0 THREAD_BLOCKED tid=104 name=diag_comm prio=30
+7200 cpu0 THREAD_RUNNING tid=103 name=can_logger prio=10
+7400 cpu0 MUTEX_UNLOCK tid=103 name=can_logger prio=10 mutex=can_bus_mtx
+7400 cpu0 THREAD_READY tid=101 name=brake_ctl prio=60
+7400 cpu0 THREAD_RUNNING tid=101 name=brake_ctl prio=60
+7400 cpu0 MUTEX_LOCK tid=101 name=brake_ctl prio=60 mutex=can_bus_mtx
+7507 cpu1 ISR_ENTER irq=34 raised=7500 budget=50
+7531 cpu1 ISR_EXIT irq=34
+8000 cpu0 THREAD_BLOCKED tid=101 name=brake_ctl prio=60
+8000 cpu0 THREAD_RUNNING tid=103 name=can_logger prio=10
+9000 cpu0 THREAD_BLOCKED tid=103 name=can_logger prio=10
+10000 cpu1 THREAD_READY tid=110 name=radar_rx prio=55
+10019 cpu1 THREAD_RUNNING tid=110 name=radar_rx prio=55
+10359 cpu1 THREAD_BLOCKED tid=110 name=radar_rx prio=55
+11000 cpu0 THREAD_READY tid=101 name=brake_ctl prio=60
+11009 cpu0 THREAD_RUNNING tid=101 name=brake_ctl prio=60
+11520 cpu0 THREAD_BLOCKED tid=101 name=brake_ctl prio=60
+12512 cpu1 ISR_ENTER irq=34 raised=12500 budget=50
+12543 cpu1 ISR_EXIT irq=34
+15000 cpu1 THREAD_READY tid=110 name=radar_rx prio=55
+15019 cpu1 THREAD_RUNNING tid=110 name=radar_rx prio=55
+15359 cpu1 THREAD_BLOCKED tid=110 name=radar_rx prio=55
+17509 cpu1 ISR_ENTER irq=34 raised=17500 budget=50
+17649 cpu1 ISR_EXIT irq=34
+20000 cpu0 THREAD_READY tid=103 name=can_logger prio=10
+20000 cpu0 THREAD_RUNNING tid=103 name=can_logger prio=10
+20000 cpu1 THREAD_READY tid=110 name=radar_rx prio=55
+20012 cpu1 THREAD_RUNNING tid=110 name=radar_rx prio=55
+20100 cpu0 MUTEX_LOCK tid=103 name=can_logger prio=10 mutex=log_mtx
+20200 cpu0 THREAD_READY tid=102 name=sensor_fusion prio=40
+20200 cpu0 THREAD_RUNNING tid=102 name=sensor_fusion prio=40
+20250 cpu0 MUTEX_LOCK tid=102 name=sensor_fusion prio=40 mutex=can_bus_mtx
+20300 cpu0 MUTEX_CONTEND tid=102 name=sensor_fusion prio=40 mutex=log_mtx owner=103
+20300 cpu0 THREAD_RUNNING tid=103 name=can_logger prio=10
+20352 cpu1 THREAD_BLOCKED tid=110 name=radar_rx prio=55
+20500 cpu0 THREAD_READY tid=104 name=diag_comm prio=30
+20500 cpu0 THREAD_RUNNING tid=104 name=diag_comm prio=30
+21000 cpu0 THREAD_READY tid=101 name=brake_ctl prio=60
+21005 cpu0 THREAD_RUNNING tid=101 name=brake_ctl prio=60
+21050 cpu0 MUTEX_CONTEND tid=101 name=brake_ctl prio=60 mutex=can_bus_mtx owner=102
+21050 cpu0 THREAD_RUNNING tid=104 name=diag_comm prio=30
+22513 cpu1 ISR_ENTER irq=34 raised=22500 budget=50
+22543 cpu1 ISR_EXIT irq=34
+25000 cpu0 THREAD_BLOCKED tid=104 name=diag_comm prio=30
+25000 cpu0 THREAD_RUNNING tid=103 name=can_logger prio=10
+25000 cpu1 THREAD_READY tid=110 name=radar_rx prio=55
+25015 cpu1 THREAD_RUNNING tid=110 name=radar_rx prio=55
+25200 cpu0 MUTEX_UNLOCK tid=103 name=can_logger prio=10 mutex=log_mtx
+25200 cpu0 THREAD_READY tid=102 name=sensor_fusion prio=40
+25200 cpu0 THREAD_RUNNING tid=102 name=sensor_fusion prio=40
+25200 cpu0 MUTEX_LOCK tid=102 name=sensor_fusion prio=40 mutex=log_mtx
+25355 cpu1 THREAD_BLOCKED tid=110 name=radar_rx prio=55
+25400 cpu0 MUTEX_UNLOCK tid=102 name=sensor_fusion prio=40 mutex=log_mtx
+25500 cpu0 MUTEX_UNLOCK tid=102 name=sensor_fusion prio=40 mutex=can_bus_mtx
+25500 cpu0 THREAD_READY tid=101 name=brake_ctl prio=60
+25500 cpu0 THREAD_RUNNING tid=101 name=brake_ctl prio=60
+25500 cpu0 MUTEX_LOCK tid=101 name=brake_ctl prio=60 mutex=can_bus_mtx
+26200 cpu0 THREAD_BLOCKED tid=101 name=brake_ctl prio=60
+26200 cpu0 THREAD_RUNNING tid=102 name=sensor_fusion prio=40
+27000 cpu0 THREAD_BLOCKED tid=102 name=sensor_fusion prio=40
+27000 cpu0 THREAD_RUNNING tid=103 name=can_logger prio=10
+27506 cpu1 ISR_ENTER irq=34 raised=27500 budget=50
+27528 cpu1 ISR_EXIT irq=34
+28000 cpu0 THREAD_BLOCKED tid=103 name=can_logger prio=10
+28000 cpu0 THREAD_RUNNING tid=105 name=telemetry_up prio=8
+29000 cpu0 THREAD_BLOCKED tid=105 name=telemetry_up prio=8
+30000 cpu1 THREAD_READY tid=110 name=radar_rx prio=55
+30024 cpu1 THREAD_RUNNING tid=110 name=radar_rx prio=55
+30364 cpu1 THREAD_BLOCKED tid=110 name=radar_rx prio=55
+31000 cpu0 THREAD_READY tid=101 name=brake_ctl prio=60
+31007 cpu0 THREAD_RUNNING tid=101 name=brake_ctl prio=60
+31520 cpu0 THREAD_BLOCKED tid=101 name=brake_ctl prio=60
+32513 cpu1 ISR_ENTER irq=34 raised=32500 budget=50
+32535 cpu1 ISR_EXIT irq=34

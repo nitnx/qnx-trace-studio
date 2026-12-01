@@ -1,0 +1,764 @@
+[
+ {
+  "ts": 0,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 0,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 0,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 19,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 100,
+  "cpu": 0,
+  "type": "MUTEX_LOCK",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10,
+  "mutex": "can_bus_mtx"
+ },
+ {
+  "ts": 359,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 1000,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 1005,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 1050,
+  "cpu": 0,
+  "type": "MUTEX_CONTEND",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60,
+  "mutex": "can_bus_mtx",
+  "owner": 103
+ },
+ {
+  "ts": 1050,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 1200,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 1200,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 1300,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 104,
+  "name": "diag_comm",
+  "prio": 30
+ },
+ {
+  "ts": 2000,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 105,
+  "name": "telemetry_up",
+  "prio": 8
+ },
+ {
+  "ts": 2510,
+  "cpu": 1,
+  "type": "ISR_ENTER",
+  "irq": 34,
+  "raised": 2500,
+  "budget": 50
+ },
+ {
+  "ts": 2539,
+  "cpu": 1,
+  "type": "ISR_EXIT",
+  "irq": 34
+ },
+ {
+  "ts": 5000,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 5016,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 5200,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 5200,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 104,
+  "name": "diag_comm",
+  "prio": 30
+ },
+ {
+  "ts": 5356,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 7200,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 104,
+  "name": "diag_comm",
+  "prio": 30
+ },
+ {
+  "ts": 7200,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 7400,
+  "cpu": 0,
+  "type": "MUTEX_UNLOCK",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10,
+  "mutex": "can_bus_mtx"
+ },
+ {
+  "ts": 7400,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 7400,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 7400,
+  "cpu": 0,
+  "type": "MUTEX_LOCK",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60,
+  "mutex": "can_bus_mtx"
+ },
+ {
+  "ts": 7507,
+  "cpu": 1,
+  "type": "ISR_ENTER",
+  "irq": 34,
+  "raised": 7500,
+  "budget": 50
+ },
+ {
+  "ts": 7531,
+  "cpu": 1,
+  "type": "ISR_EXIT",
+  "irq": 34
+ },
+ {
+  "ts": 8000,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 8000,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 9000,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 10000,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 10019,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 10359,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 11000,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 11009,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 11520,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 12512,
+  "cpu": 1,
+  "type": "ISR_ENTER",
+  "irq": 34,
+  "raised": 12500,
+  "budget": 50
+ },
+ {
+  "ts": 12543,
+  "cpu": 1,
+  "type": "ISR_EXIT",
+  "irq": 34
+ },
+ {
+  "ts": 15000,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 15019,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 15359,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 17509,
+  "cpu": 1,
+  "type": "ISR_ENTER",
+  "irq": 34,
+  "raised": 17500,
+  "budget": 50
+ },
+ {
+  "ts": 17649,
+  "cpu": 1,
+  "type": "ISR_EXIT",
+  "irq": 34
+ },
+ {
+  "ts": 20000,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 20000,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 20000,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 20012,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 20100,
+  "cpu": 0,
+  "type": "MUTEX_LOCK",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10,
+  "mutex": "log_mtx"
+ },
+ {
+  "ts": 20200,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 20200,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 20250,
+  "cpu": 0,
+  "type": "MUTEX_LOCK",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40,
+  "mutex": "can_bus_mtx"
+ },
+ {
+  "ts": 20300,
+  "cpu": 0,
+  "type": "MUTEX_CONTEND",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40,
+  "mutex": "log_mtx",
+  "owner": 103
+ },
+ {
+  "ts": 20300,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 20352,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 20500,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 104,
+  "name": "diag_comm",
+  "prio": 30
+ },
+ {
+  "ts": 20500,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 104,
+  "name": "diag_comm",
+  "prio": 30
+ },
+ {
+  "ts": 21000,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 21005,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 21050,
+  "cpu": 0,
+  "type": "MUTEX_CONTEND",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60,
+  "mutex": "can_bus_mtx",
+  "owner": 102
+ },
+ {
+  "ts": 21050,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 104,
+  "name": "diag_comm",
+  "prio": 30
+ },
+ {
+  "ts": 22513,
+  "cpu": 1,
+  "type": "ISR_ENTER",
+  "irq": 34,
+  "raised": 22500,
+  "budget": 50
+ },
+ {
+  "ts": 22543,
+  "cpu": 1,
+  "type": "ISR_EXIT",
+  "irq": 34
+ },
+ {
+  "ts": 25000,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 104,
+  "name": "diag_comm",
+  "prio": 30
+ },
+ {
+  "ts": 25000,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 25000,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 25015,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 25200,
+  "cpu": 0,
+  "type": "MUTEX_UNLOCK",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10,
+  "mutex": "log_mtx"
+ },
+ {
+  "ts": 25200,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 25200,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 25200,
+  "cpu": 0,
+  "type": "MUTEX_LOCK",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40,
+  "mutex": "log_mtx"
+ },
+ {
+  "ts": 25355,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 25400,
+  "cpu": 0,
+  "type": "MUTEX_UNLOCK",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40,
+  "mutex": "log_mtx"
+ },
+ {
+  "ts": 25500,
+  "cpu": 0,
+  "type": "MUTEX_UNLOCK",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40,
+  "mutex": "can_bus_mtx"
+ },
+ {
+  "ts": 25500,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 25500,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 25500,
+  "cpu": 0,
+  "type": "MUTEX_LOCK",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60,
+  "mutex": "can_bus_mtx"
+ },
+ {
+  "ts": 26200,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 26200,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 27000,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 102,
+  "name": "sensor_fusion",
+  "prio": 40
+ },
+ {
+  "ts": 27000,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 27506,
+  "cpu": 1,
+  "type": "ISR_ENTER",
+  "irq": 34,
+  "raised": 27500,
+  "budget": 50
+ },
+ {
+  "ts": 27528,
+  "cpu": 1,
+  "type": "ISR_EXIT",
+  "irq": 34
+ },
+ {
+  "ts": 28000,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 103,
+  "name": "can_logger",
+  "prio": 10
+ },
+ {
+  "ts": 28000,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 105,
+  "name": "telemetry_up",
+  "prio": 8
+ },
+ {
+  "ts": 29000,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 105,
+  "name": "telemetry_up",
+  "prio": 8
+ },
+ {
+  "ts": 30000,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 30024,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 30364,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 110,
+  "name": "radar_rx",
+  "prio": 55
+ },
+ {
+  "ts": 31000,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 31007,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 31520,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 101,
+  "name": "brake_ctl",
+  "prio": 60
+ },
+ {
+  "ts": 32513,
+  "cpu": 1,
+  "type": "ISR_ENTER",
+  "irq": 34,
+  "raised": 32500,
+  "budget": 50
+ },
+ {
+  "ts": 32535,
+  "cpu": 1,
+  "type": "ISR_EXIT",
+  "irq": 34
+ }
+]

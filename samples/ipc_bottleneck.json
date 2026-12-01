@@ -1,0 +1,5466 @@
+[
+ {
+  "ts": 470,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 480,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 500,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 1
+ },
+ {
+  "ts": 504,
+  "cpu": 3,
+  "type": "THREAD_READY",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50
+ },
+ {
+  "ts": 512,
+  "cpu": 3,
+  "type": "THREAD_RUNNING",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50
+ },
+ {
+  "ts": 515,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 590,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 600,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 620,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 2
+ },
+ {
+  "ts": 635,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 710,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 720,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 740,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 3
+ },
+ {
+  "ts": 755,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 1243,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 1
+ },
+ {
+  "ts": 1251,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 1257,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 1347,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 1470,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 1480,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 1500,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 4
+ },
+ {
+  "ts": 1515,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 2041,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 2
+ },
+ {
+  "ts": 2049,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 2055,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 2145,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 2348,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 2358,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 2378,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 5
+ },
+ {
+  "ts": 2393,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 2804,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 3
+ },
+ {
+  "ts": 2812,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 2818,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 2908,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 3064,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 3074,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 3094,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 6
+ },
+ {
+  "ts": 3109,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 3550,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 4
+ },
+ {
+  "ts": 3558,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 3564,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 3654,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 3798,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 3808,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 3828,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 7
+ },
+ {
+  "ts": 3843,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 4335,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 5
+ },
+ {
+  "ts": 4343,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 4349,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 4439,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 4648,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 4658,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 4678,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 8
+ },
+ {
+  "ts": 4693,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 5099,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 6
+ },
+ {
+  "ts": 5107,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 5113,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 5203,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 5366,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 5376,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 5396,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 9
+ },
+ {
+  "ts": 5411,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 5859,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 7
+ },
+ {
+  "ts": 5867,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 5873,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 5963,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 6095,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 6105,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 6125,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 10
+ },
+ {
+  "ts": 6140,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 6646,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 8
+ },
+ {
+  "ts": 6654,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 6660,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 6750,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 6965,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 6975,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 6995,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 11
+ },
+ {
+  "ts": 7010,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 7388,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 9
+ },
+ {
+  "ts": 7396,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 7402,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 7492,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 7672,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 7682,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 7702,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 12
+ },
+ {
+  "ts": 7717,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 8115,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 10
+ },
+ {
+  "ts": 8123,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 8129,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 8219,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 8356,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 8366,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 8386,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 13
+ },
+ {
+  "ts": 8401,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 8895,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 11
+ },
+ {
+  "ts": 8903,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 8909,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 8999,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 9177,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 9187,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 9207,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 14
+ },
+ {
+  "ts": 9222,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 9666,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 12
+ },
+ {
+  "ts": 9674,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 9680,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 9770,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 9946,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 9956,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 9976,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 15
+ },
+ {
+  "ts": 9991,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 10399,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 13
+ },
+ {
+  "ts": 10407,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 10413,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 10503,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 10644,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 10654,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 10674,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 16
+ },
+ {
+  "ts": 10689,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 11171,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 14
+ },
+ {
+  "ts": 11179,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 11185,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 11275,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 11484,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 11494,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 11514,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 17
+ },
+ {
+  "ts": 11529,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 11959,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 15
+ },
+ {
+  "ts": 11967,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 11973,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 12063,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 12225,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 12235,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 12255,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 18
+ },
+ {
+  "ts": 12270,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 12712,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 16
+ },
+ {
+  "ts": 12720,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 12726,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 12816,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 12933,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 12943,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 12963,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 19
+ },
+ {
+  "ts": 12978,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 13433,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 17
+ },
+ {
+  "ts": 13441,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 13447,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 13537,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 13733,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 13743,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 13763,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 20
+ },
+ {
+  "ts": 13778,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 14186,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 18
+ },
+ {
+  "ts": 14194,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 14200,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 14290,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 14455,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 14465,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 14485,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 21
+ },
+ {
+  "ts": 14500,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 14958,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 19
+ },
+ {
+  "ts": 14966,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 14972,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 15062,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 15192,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 15202,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 15222,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 22
+ },
+ {
+  "ts": 15237,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 15704,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 20
+ },
+ {
+  "ts": 15712,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 15718,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 15808,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 16023,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 16033,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 16053,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 23
+ },
+ {
+  "ts": 16068,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 16444,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 21
+ },
+ {
+  "ts": 16452,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 16458,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 16548,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 16695,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 16705,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 16725,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 24
+ },
+ {
+  "ts": 16740,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 17208,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 22
+ },
+ {
+  "ts": 17216,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 17222,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 17312,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 17437,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 17447,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 17467,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 25
+ },
+ {
+  "ts": 17482,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 17990,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 23
+ },
+ {
+  "ts": 17998,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 18004,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 18094,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 18309,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 18319,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 18339,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 26
+ },
+ {
+  "ts": 18354,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 18771,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 24
+ },
+ {
+  "ts": 18779,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 18785,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 18875,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 19044,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 19054,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 19074,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 27
+ },
+ {
+  "ts": 19089,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 19533,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 25
+ },
+ {
+  "ts": 19541,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 19547,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 19637,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 19784,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 19794,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 19814,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 28
+ },
+ {
+  "ts": 19829,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 20303,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 26
+ },
+ {
+  "ts": 20311,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 20317,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 20407,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 20584,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 20594,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 20614,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 29
+ },
+ {
+  "ts": 20629,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 21102,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 27
+ },
+ {
+  "ts": 21110,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 21116,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 21206,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 21357,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 21367,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 21387,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 30
+ },
+ {
+  "ts": 21402,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 21900,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 28
+ },
+ {
+  "ts": 21908,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 21914,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 22004,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 22122,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 22132,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 22152,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 31
+ },
+ {
+  "ts": 22167,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 22664,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 29
+ },
+ {
+  "ts": 22672,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 22678,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 22768,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 22970,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 22980,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 23000,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 32
+ },
+ {
+  "ts": 23015,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 23412,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 30
+ },
+ {
+  "ts": 23420,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 23426,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 23516,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 23667,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 23677,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 23697,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 33
+ },
+ {
+  "ts": 23712,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 24186,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 31
+ },
+ {
+  "ts": 24194,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 24200,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 24290,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 24442,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 24452,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 24472,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 34
+ },
+ {
+  "ts": 24487,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 24920,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 32
+ },
+ {
+  "ts": 24928,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 24934,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 25024,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 25213,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 25223,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 25243,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 35
+ },
+ {
+  "ts": 25258,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 25707,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 33
+ },
+ {
+  "ts": 25715,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 25721,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 25811,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 25976,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 25986,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 26006,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 36
+ },
+ {
+  "ts": 26021,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 26478,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 34
+ },
+ {
+  "ts": 26486,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 26492,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 26582,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 26702,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 26712,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 26732,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 37
+ },
+ {
+  "ts": 26747,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 27263,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 35
+ },
+ {
+  "ts": 27271,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 27277,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 27367,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 27565,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 27575,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 27595,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 38
+ },
+ {
+  "ts": 27610,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 28037,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 36
+ },
+ {
+  "ts": 28045,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 28051,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 28141,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 28320,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 28330,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 28350,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 39
+ },
+ {
+  "ts": 28365,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 28805,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 37
+ },
+ {
+  "ts": 28813,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 28819,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 28909,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 29034,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 29044,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 29064,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 40
+ },
+ {
+  "ts": 29079,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 29539,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 38
+ },
+ {
+  "ts": 29547,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 29553,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 29643,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 29830,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 29840,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 29860,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 41
+ },
+ {
+  "ts": 29875,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 30334,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 39
+ },
+ {
+  "ts": 30342,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 30348,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 30438,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 30603,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 30613,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 30633,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 42
+ },
+ {
+  "ts": 30648,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 31118,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 40
+ },
+ {
+  "ts": 31126,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 31132,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 31222,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 31341,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 31351,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 31371,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 43
+ },
+ {
+  "ts": 31386,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 31887,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 41
+ },
+ {
+  "ts": 31895,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 31901,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 31991,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 32173,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 32183,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 32203,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 44
+ },
+ {
+  "ts": 32218,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 32607,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 42
+ },
+ {
+  "ts": 32615,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 32621,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 32711,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 32884,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 32894,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 32914,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 45
+ },
+ {
+  "ts": 32929,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 33364,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 43
+ },
+ {
+  "ts": 33372,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 33378,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 33468,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 33596,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 33606,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 33626,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 46
+ },
+ {
+  "ts": 33641,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 34133,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 44
+ },
+ {
+  "ts": 34141,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 34147,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 34237,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 34438,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 34448,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 34468,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 47
+ },
+ {
+  "ts": 34483,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 34886,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 45
+ },
+ {
+  "ts": 34894,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 34900,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 34990,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 35140,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 35150,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 35170,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 48
+ },
+ {
+  "ts": 35185,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 35647,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 46
+ },
+ {
+  "ts": 35655,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 35661,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 35751,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 35871,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 35881,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 35901,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 49
+ },
+ {
+  "ts": 35916,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 36389,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 47
+ },
+ {
+  "ts": 36397,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 36403,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 36493,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 36693,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 36703,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 36723,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 50
+ },
+ {
+  "ts": 36738,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 37142,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 48
+ },
+ {
+  "ts": 37150,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 37156,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 37246,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 37403,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 37413,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 37433,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 51
+ },
+ {
+  "ts": 37448,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 37896,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 49
+ },
+ {
+  "ts": 37904,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 37910,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 38000,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 38153,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 38163,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 38183,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 52
+ },
+ {
+  "ts": 38198,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 38695,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 50
+ },
+ {
+  "ts": 38703,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 38709,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 38799,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 39001,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 39011,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 39031,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 53
+ },
+ {
+  "ts": 39046,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 39467,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 51
+ },
+ {
+  "ts": 39475,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 39481,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 39571,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 39720,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 39730,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 39750,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 54
+ },
+ {
+  "ts": 39765,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 40234,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 52
+ },
+ {
+  "ts": 40242,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 40248,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 40338,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 40458,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 40468,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 40488,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 55
+ },
+ {
+  "ts": 40503,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 40965,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 53
+ },
+ {
+  "ts": 40973,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 40979,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 41069,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 41268,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 41278,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 41298,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 56
+ },
+ {
+  "ts": 41313,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 41716,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 54
+ },
+ {
+  "ts": 41724,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 41730,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 41820,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 41967,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 41977,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 41997,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 57
+ },
+ {
+  "ts": 42012,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 42468,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 55
+ },
+ {
+  "ts": 42476,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 42482,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 42572,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 42701,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 42711,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 42731,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 58
+ },
+ {
+  "ts": 42746,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 43205,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 56
+ },
+ {
+  "ts": 43213,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 43219,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 43309,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 43501,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 43511,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 43531,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 59
+ },
+ {
+  "ts": 43546,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 43944,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 57
+ },
+ {
+  "ts": 43952,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 43958,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 44048,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 44223,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 44233,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 44253,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 60
+ },
+ {
+  "ts": 44268,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 44723,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 58
+ },
+ {
+  "ts": 44731,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 44737,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 44827,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 44971,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 44981,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 45001,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 61
+ },
+ {
+  "ts": 45016,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 45480,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 59
+ },
+ {
+  "ts": 45488,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 45494,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 45584,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 45785,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 45795,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 45815,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 62
+ },
+ {
+  "ts": 45830,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 46214,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 60
+ },
+ {
+  "ts": 46222,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 46228,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 46318,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 46481,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 46491,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 46511,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 63
+ },
+ {
+  "ts": 46526,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 46957,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 61
+ },
+ {
+  "ts": 46965,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 46971,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 47061,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 47185,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 47195,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 47215,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 64
+ },
+ {
+  "ts": 47230,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 47749,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 62
+ },
+ {
+  "ts": 47757,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 47763,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 47853,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 48067,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 48077,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 48097,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 65
+ },
+ {
+  "ts": 48112,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 48485,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 63
+ },
+ {
+  "ts": 48493,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 48499,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 48589,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 48752,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 48762,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 48782,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 66
+ },
+ {
+  "ts": 48797,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 49227,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 64
+ },
+ {
+  "ts": 49235,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 49241,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 49331,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 49485,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 49495,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 49515,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 67
+ },
+ {
+  "ts": 49530,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 49983,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 65
+ },
+ {
+  "ts": 49991,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 49997,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 50087,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 50298,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 50308,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 50328,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 68
+ },
+ {
+  "ts": 50343,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 50726,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 66
+ },
+ {
+  "ts": 50734,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 50740,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 50830,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 51014,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 51024,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 51044,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 69
+ },
+ {
+  "ts": 51059,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 51484,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 67
+ },
+ {
+  "ts": 51492,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 51498,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 51588,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 51716,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 51726,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 51746,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 70
+ },
+ {
+  "ts": 51761,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 52282,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 68
+ },
+ {
+  "ts": 52290,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 52296,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 52386,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 52583,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 52593,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 52613,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 71
+ },
+ {
+  "ts": 52628,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 53046,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 69
+ },
+ {
+  "ts": 53054,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 53060,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 53150,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 53299,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 53309,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 53329,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 72
+ },
+ {
+  "ts": 53344,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 53785,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 70
+ },
+ {
+  "ts": 53793,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 53799,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 53889,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 54006,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 54016,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 54036,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 73
+ },
+ {
+  "ts": 54051,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 54519,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 71
+ },
+ {
+  "ts": 54527,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 54533,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 54623,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 54808,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 54818,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 54838,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 74
+ },
+ {
+  "ts": 54853,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 55304,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 72
+ },
+ {
+  "ts": 55312,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 55318,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 55408,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 55584,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 55594,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 55614,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 75
+ },
+ {
+  "ts": 55629,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 56066,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 73
+ },
+ {
+  "ts": 56074,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 56080,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 56170,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 56316,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 56326,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 56346,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 76
+ },
+ {
+  "ts": 56361,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 56844,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 74
+ },
+ {
+  "ts": 56852,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 56858,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 56948,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 57149,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 57159,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 57179,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 77
+ },
+ {
+  "ts": 57194,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 57583,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 75
+ },
+ {
+  "ts": 57591,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 57597,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 57687,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 57858,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 57868,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 57888,
+  "cpu": 2,
+  "type": "IPC_SEND_PULSE",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70,
+  "dst": 330,
+  "seq": 78
+ },
+ {
+  "ts": 57903,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 58311,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 76
+ },
+ {
+  "ts": 58319,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 58325,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 58415,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 58546,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 58556,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 58576,
+  "cpu": 0,
+  "type": "IPC_SEND_PULSE",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80,
+  "dst": 330,
+  "seq": 79
+ },
+ {
+  "ts": 58591,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 59105,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 77
+ },
+ {
+  "ts": 59113,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 59119,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 59209,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 59418,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 59428,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 59448,
+  "cpu": 1,
+  "type": "IPC_SEND_PULSE",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75,
+  "dst": 330,
+  "seq": 80
+ },
+ {
+  "ts": 59463,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 59832,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 303,
+  "seq": 78
+ },
+ {
+  "ts": 59840,
+  "cpu": 2,
+  "type": "THREAD_READY",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 59846,
+  "cpu": 2,
+  "type": "THREAD_RUNNING",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 59936,
+  "cpu": 2,
+  "type": "THREAD_BLOCKED",
+  "tid": 303,
+  "name": "path_plan",
+  "prio": 70
+ },
+ {
+  "ts": 60569,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 301,
+  "seq": 79
+ },
+ {
+  "ts": 60577,
+  "cpu": 0,
+  "type": "THREAD_READY",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 60583,
+  "cpu": 0,
+  "type": "THREAD_RUNNING",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 60673,
+  "cpu": 0,
+  "type": "THREAD_BLOCKED",
+  "tid": 301,
+  "name": "cam_fusion",
+  "prio": 80
+ },
+ {
+  "ts": 61356,
+  "cpu": 3,
+  "type": "IPC_SEND_PULSE",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50,
+  "dst": 302,
+  "seq": 80
+ },
+ {
+  "ts": 61356,
+  "cpu": 3,
+  "type": "THREAD_BLOCKED",
+  "tid": 330,
+  "name": "nav_server",
+  "prio": 50
+ },
+ {
+  "ts": 61364,
+  "cpu": 1,
+  "type": "THREAD_READY",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 61370,
+  "cpu": 1,
+  "type": "THREAD_RUNNING",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ },
+ {
+  "ts": 61460,
+  "cpu": 1,
+  "type": "THREAD_BLOCKED",
+  "tid": 302,
+  "name": "lidar_proc",
+  "prio": 75
+ }
+]

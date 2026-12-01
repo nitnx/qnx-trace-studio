@@ -1,0 +1,30 @@
+{
+  "name": "qnx-trace-studio",
+  "version": "1.0.0",
+  "description": "Host-based QNX Neutrino 8.0 kernel trace, priority-inversion & latency-spike analyzer (CLI + Web Studio)",
+  "license": "MIT",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "analyze": "tsx src/cli/analyze.ts",
+    "samples": "tsx src/cli/genSamples.ts"
+  },
+  "dependencies": {
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "@types/react-dom": "19.3.0",
+    "@vitejs/plugin-react": "6.3.0",
+    "tsx": "4.23.15",
+    "typescript": "7.0.2",
+    "vite": "8.4.0",
+    "vitest": "5.1.2"
+  }
+}
